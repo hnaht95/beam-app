@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sat, 05 Dec 2026 15:57:55 +0700</pubDate>
-            <sparkle:version>67</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 16:44:57 +0700</pubDate>
+            <sparkle:version>68</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,11 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (67)</h2>
-<h3>Đã cải thiện</h3>
-<ul><li>Chữ nét hơn trên màn hình Retina: phần màn hình đứng yên giờ được gửi với đủ điểm ảnh của màn hình (5K trên màn 5K) thay vì bằng cỡ video. Phóng to trên iPhone hay iPad, chữ mịn như nhìn thẳng vào màn hình Mac. Video lúc chuyển động vẫn nhẹ như cũ.</li></ul>
+<h2>Có gì mới ở 0.1.0 (68)</h2>
+<h3>Đã sửa</h3>
+<ul><li>Cửa sổ File báo rõ "Chưa có máy nào đang điều khiển" khi không còn máy nào kết nối, thay vì báo như gửi file bị lỗi.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-67/Beam-0.1.0-67.zip" length="15604572" type="application/octet-stream" sparkle:edSignature="oTj6FuWPEP3zB6/6qr0ZrWg1XUBVKsLCvG/U7/CfO9uXpHsvEyUG7/F2UbNRaRTqFr+FJDQjuBtaYDoRE8u+Cg=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-68/Beam-0.1.0-68.zip" length="15608100" type="application/octet-stream" sparkle:edSignature="1OoDuSgpk6ZKcB1H8lKXBfxqg7OUcyTI547OSkNxkRjonGARgIHZP+Uec+da7Vno8BK9Pi8Gc90osjCyOocLBA=="/>
         </item>
     </channel>
 </rss>
