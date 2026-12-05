@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sat, 05 Dec 2026 14:16:18 +0700</pubDate>
-            <sparkle:version>62</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 14:23:50 +0700</pubDate>
+            <sparkle:version>63</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,11 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (62)</h2>
-<h3>Đã cải thiện</h3>
-<ul><li>Cửa sổ File: vùng kéo thả có khung bo góc và biểu tượng thư mục, sáng lên khi rê chuột vào hoặc khi kéo file tới; bấm vào khung cũng chọn được file.</li><li>Các nút trong cửa sổ File sáng lên khi rê chuột vào.</li></ul>
+<h2>Có gì mới ở 0.1.0 (63)</h2>
+<h3>Đã thay đổi</h3>
+<ul><li>Biểu tượng mới trên thanh menu: một cửa sổ có con trỏ chuột.</li><li>Thêm máy khác trong menu mở riêng ô nhập ID và PIN, không mở kèm cửa sổ Beam phía sau. Kết nối được thì tự đóng; nhập sai thì báo ngay trong ô đó.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-62/Beam-0.1.0-62.zip" length="15474106" type="application/octet-stream" sparkle:edSignature="f/3htnOaCvbcpYnxRvd988+A71CN0ybvw9kYGYW5edtczNOv/hxCRDQulDY4lSzp3U3yKl2UW0u5MktajnrsAg=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-63/Beam-0.1.0-63.zip" length="15477549" type="application/octet-stream" sparkle:edSignature="2AV8M9pajLrZehs3lx+fat7JyjgFj7510h96uqcW9yX2wSikgU808MxMQZHhIzkR788cfFBcLMoGobGmRAaIDg=="/>
         </item>
     </channel>
 </rss>
