@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sat, 05 Dec 2026 14:23:50 +0700</pubDate>
-            <sparkle:version>63</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 14:29:36 +0700</pubDate>
+            <sparkle:version>64</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,11 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (63)</h2>
+<h2>Có gì mới ở 0.1.0 (64)</h2>
 <h3>Đã thay đổi</h3>
-<ul><li>Biểu tượng mới trên thanh menu: một cửa sổ có con trỏ chuột.</li><li>Thêm máy khác trong menu mở riêng ô nhập ID và PIN, không mở kèm cửa sổ Beam phía sau. Kết nối được thì tự đóng; nhập sai thì báo ngay trong ô đó.</li></ul>
+<ul><li>Biểu tượng app mới: con trỏ chuột màu vàng trên nền trắng.</li><li>Biểu tượng Beam trên thanh menu to hơn một chút, dễ nhìn hơn.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-63/Beam-0.1.0-63.zip" length="15477549" type="application/octet-stream" sparkle:edSignature="2AV8M9pajLrZehs3lx+fat7JyjgFj7510h96uqcW9yX2wSikgU808MxMQZHhIzkR788cfFBcLMoGobGmRAaIDg=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-64/Beam-0.1.0-64.zip" length="15424174" type="application/octet-stream" sparkle:edSignature="5MLr2HFgzzg2aNG47iqkrVt1dVqhQf+6T5T0R/Jvfk18HUFpZQlIqrh/9xA8xJkGygha3DhW5PTH0rzZl5xtCQ=="/>
         </item>
     </channel>
 </rss>
