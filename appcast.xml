@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sat, 05 Dec 2026 13:45:34 +0700</pubDate>
-            <sparkle:version>60</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 14:02:45 +0700</pubDate>
+            <sparkle:version>61</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,13 +34,13 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (60)</h2>
-<h3>Đã thêm</h3>
-<ul><li>Truyền file giữa hai máy. Kéo file hoặc thư mục thả vào cửa sổ đang điều khiển, hoặc bấm nút Gửi file trên thanh công cụ, để gửi sang máy kia. Thư mục được nén thành .zip trước khi gửi.</li><li>Cửa sổ File (nút File trên thanh công cụ): khung để kéo thả hoặc chọn file, tiến trình file đang truyền, file máy kia đang giữ (ví dụ thả vào cửa sổ CAPTDriver trên Windows) kèm nút Tải về, và danh sách file đã gửi, đã nhận.</li><li>Khi đang truyền, một khung nhỏ trên đầu màn hình cho biết tiến trình; xong thì hiện Đã nhận, bấm vào để thấy file trong Finder. File nhận được vào thư mục Tải về.</li><li>Khi có máy đang điều khiển Mac này, menu Beam có mục Gửi file cho máy đang điều khiển, mở cùng cửa sổ File đó.</li><li>Cửa sổ Beam giống màn hình chính trên iPhone và iPad: các máy đã lưu hiện thành thẻ, bấm một lần để kết nối, thêm máy bằng ID và PIN. Mở từ mục Mở cửa sổ Beam trong menu, hoặc mở lại app Beam.</li></ul>
+<h2>Có gì mới ở 0.1.0 (61)</h2>
+<h3>Đã cải thiện</h3>
+<ul><li>Thêm máy: gõ liền ID rồi PIN như một ô. Đủ 6 số ID là tự sang PIN, đủ PIN là tự kết nối; dán cả ID và PIN một lần cũng được. Bấm xoá khi PIN trống thì quay về ID. PIN sai thì ô PIN tự xoá để gõ lại.</li><li>Cửa sổ File gọn hơn: đơn sắc, không còn khung nền, chỉ hiện viền khi đang kéo file vào.</li></ul>
 <h3>Đã thay đổi</h3>
-<ul><li>Các nút trên thanh công cụ của cửa sổ điều khiển làm lại cho đồng bộ, chia thành ba nhóm: phím tắt, màn hình, file.</li><li>Cửa sổ điều khiển chỉ mở khi đã kết nối xong; lỗi kết nối hiện ngay trên thẻ của máy đó.</li></ul>
+<ul><li>Thanh công cụ của cửa sổ điều khiển chỉ còn một nút File; gửi file bằng nút Chọn file trong cửa sổ File, hoặc kéo thả vào cửa sổ điều khiển như trước.</li><li>Menu Beam: mục Mở cửa sổ Beam đổi thành Thêm máy khác, mở thẳng ô nhập ID và PIN. Cửa sổ Beam vẫn mở được khi mở lại app.</li><li>Mục Kiểm tra cập nhật luôn hiện số phiên bản đang dùng.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-60/Beam-0.1.0-60.zip" length="15465275" type="application/octet-stream" sparkle:edSignature="qpMpPSJWdCNR5U/ME9BBLkCX4M5QEeVReVG4v2v6SX/KUz4SeuQTpZwTynZyo4vOMi8xIUkKgt7iDKIxtuMGBQ=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-61/Beam-0.1.0-61.zip" length="15468773" type="application/octet-stream" sparkle:edSignature="rvblUhLtOSSk9kkDqUA3Ut6w4rLUcvozfi8e35dZQsTTjCpvnLVUzAj/PcCSHtwKEJRxHhO4pBp9jhPRO7QqDw=="/>
         </item>
     </channel>
 </rss>
