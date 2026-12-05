@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Thu, 26 Nov 2026 09:26:12 +0700</pubDate>
-            <sparkle:version>57</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 13:45:34 +0700</pubDate>
+            <sparkle:version>60</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,13 +34,13 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (57)</h2>
+<h2>Có gì mới ở 0.1.0 (60)</h2>
+<h3>Đã thêm</h3>
+<ul><li>Truyền file giữa hai máy. Kéo file hoặc thư mục thả vào cửa sổ đang điều khiển, hoặc bấm nút Gửi file trên thanh công cụ, để gửi sang máy kia. Thư mục được nén thành .zip trước khi gửi.</li><li>Cửa sổ File (nút File trên thanh công cụ): khung để kéo thả hoặc chọn file, tiến trình file đang truyền, file máy kia đang giữ (ví dụ thả vào cửa sổ CAPTDriver trên Windows) kèm nút Tải về, và danh sách file đã gửi, đã nhận.</li><li>Khi đang truyền, một khung nhỏ trên đầu màn hình cho biết tiến trình; xong thì hiện Đã nhận, bấm vào để thấy file trong Finder. File nhận được vào thư mục Tải về.</li><li>Khi có máy đang điều khiển Mac này, menu Beam có mục Gửi file cho máy đang điều khiển, mở cùng cửa sổ File đó.</li><li>Cửa sổ Beam giống màn hình chính trên iPhone và iPad: các máy đã lưu hiện thành thẻ, bấm một lần để kết nối, thêm máy bằng ID và PIN. Mở từ mục Mở cửa sổ Beam trong menu, hoặc mở lại app Beam.</li></ul>
 <h3>Đã thay đổi</h3>
-<ul><li>Bảo mật chặt hơn: Mac không còn nhận PIN chung cài sẵn trong app. Thay vào đó là PIN riêng do bạn tự đặt trong Cài đặt của app Beam trên iPhone; iPhone tự gửi PIN này cho Mac qua kết nối đã mã hóa. Cần app Beam trên iPhone bản mới.</li><li>PIN vừa dùng để ghép thiết bị hết hiệu lực ngay, không còn dùng lại được trong một phút sau đó.</li><li>Nhập sai PIN nhiều lần thì Mac khóa ghép thiết bị mới lâu dần, từ 5 phút đến tối đa 24 giờ. Thiết bị đã ghép vẫn vào bình thường.</li></ul>
-<h3>Đã sửa</h3>
-<ul><li>Một thiết bị lạ không còn giả được thiết bị đã ghép để vào Mac mà không cần PIN.</li><li>Một kết nối chưa xác thực không còn làm ngắt phiên đang xem của bạn.</li></ul>
+<ul><li>Các nút trên thanh công cụ của cửa sổ điều khiển làm lại cho đồng bộ, chia thành ba nhóm: phím tắt, màn hình, file.</li><li>Cửa sổ điều khiển chỉ mở khi đã kết nối xong; lỗi kết nối hiện ngay trên thẻ của máy đó.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-57/Beam-0.1.0-57.zip" length="15071227" type="application/octet-stream" sparkle:edSignature="ADhhzPbamD9lQ/HOj1V/RRG7EUtUVxdjTEUeArrr0Lt56A8m9ZY9aJ3aVvtd1daAdNKIeewfz4FHBGgZptwoBw=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-60/Beam-0.1.0-60.zip" length="15465275" type="application/octet-stream" sparkle:edSignature="qpMpPSJWdCNR5U/ME9BBLkCX4M5QEeVReVG4v2v6SX/KUz4SeuQTpZwTynZyo4vOMi8xIUkKgt7iDKIxtuMGBQ=="/>
         </item>
     </channel>
 </rss>
