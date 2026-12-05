@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sat, 05 Dec 2026 15:12:04 +0700</pubDate>
-            <sparkle:version>65</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 15:28:14 +0700</pubDate>
+            <sparkle:version>66</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,15 +34,13 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (65)</h2>
-<h3>Đã thêm</h3>
-<ul><li>Chữ nét như Screen Sharing khi điều khiển Mac từ Mac: phần màn hình đứng yên được gửi lại bản nét nguyên vẹn, chỗ đang gõ nét lại gần như ngay. Cần cả hai máy Mac cùng lên bản này.</li><li>Đo mạng: thanh tiêu đề cửa sổ điều khiển hiện độ trễ và băng thông, có thêm tỉ lệ mất gói khi mạng chập chờn.</li><li>Khi mạng yếu, video tự giảm độ phân giải cho mượt; chữ lúc đứng yên vẫn nét đủ.</li></ul>
-<h3>Đã cải thiện</h3>
-<ul><li>Ô thêm máy: dòng hướng dẫn chữ to hơn, biểu tượng trong câu nét và cùng màu chữ, khoảng cách các cạnh đều nhau.</li></ul>
+<h2>Có gì mới ở 0.1.0 (66)</h2>
+<h3>Đã sửa</h3>
+<ul><li>Sau khi cập nhật, máy Mac có lúc từ chối mọi kết nối với lời báo chưa cấp quyền Ghi màn hình dù quyền vẫn còn. Giờ Beam thử quay màn hình thật trước, chỉ báo thiếu quyền khi macOS thật sự từ chối.</li></ul>
 <h3>Đã thay đổi</h3>
-<ul><li>Biểu tượng Beam trên thanh menu mới: con trỏ trong ô vuông.</li><li>Cảnh báo máy kia đang khóa hoặc thiếu quyền giờ là một viên thông báo màu đen, có nút đóng.</li></ul>
+<ul><li>Biểu tượng Beam trên thanh menu to bằng biểu tượng của các app khác bên cạnh.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-65/Beam-0.1.0-65.zip" length="15566875" type="application/octet-stream" sparkle:edSignature="LkWekAHB+PozEaGQJX56G2r3Io/8ljhD6+Ar31XJSH7S62NiGBHmORL71miqXXz9SwVJ0hYZyNe8n5294II8AA=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-66/Beam-0.1.0-66.zip" length="15575607" type="application/octet-stream" sparkle:edSignature="rNMTve8WfjHgyM8RH82uKR0VftnyEK9BgTYh3a4sMaZRWFwMmfQN3wqzou9qcu6QgRj61m0Ak4srjgx0ocEyBg=="/>
         </item>
     </channel>
 </rss>
