@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sat, 05 Dec 2026 14:02:45 +0700</pubDate>
-            <sparkle:version>61</sparkle:version>
+            <pubDate>Sat, 05 Dec 2026 14:16:18 +0700</pubDate>
+            <sparkle:version>62</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,13 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (61)</h2>
+<h2>Có gì mới ở 0.1.0 (62)</h2>
 <h3>Đã cải thiện</h3>
-<ul><li>Thêm máy: gõ liền ID rồi PIN như một ô. Đủ 6 số ID là tự sang PIN, đủ PIN là tự kết nối; dán cả ID và PIN một lần cũng được. Bấm xoá khi PIN trống thì quay về ID. PIN sai thì ô PIN tự xoá để gõ lại.</li><li>Cửa sổ File gọn hơn: đơn sắc, không còn khung nền, chỉ hiện viền khi đang kéo file vào.</li></ul>
-<h3>Đã thay đổi</h3>
-<ul><li>Thanh công cụ của cửa sổ điều khiển chỉ còn một nút File; gửi file bằng nút Chọn file trong cửa sổ File, hoặc kéo thả vào cửa sổ điều khiển như trước.</li><li>Menu Beam: mục Mở cửa sổ Beam đổi thành Thêm máy khác, mở thẳng ô nhập ID và PIN. Cửa sổ Beam vẫn mở được khi mở lại app.</li><li>Mục Kiểm tra cập nhật luôn hiện số phiên bản đang dùng.</li></ul>
+<ul><li>Cửa sổ File: vùng kéo thả có khung bo góc và biểu tượng thư mục, sáng lên khi rê chuột vào hoặc khi kéo file tới; bấm vào khung cũng chọn được file.</li><li>Các nút trong cửa sổ File sáng lên khi rê chuột vào.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-61/Beam-0.1.0-61.zip" length="15468773" type="application/octet-stream" sparkle:edSignature="rvblUhLtOSSk9kkDqUA3Ut6w4rLUcvozfi8e35dZQsTTjCpvnLVUzAj/PcCSHtwKEJRxHhO4pBp9jhPRO7QqDw=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-62/Beam-0.1.0-62.zip" length="15474106" type="application/octet-stream" sparkle:edSignature="f/3htnOaCvbcpYnxRvd988+A71CN0ybvw9kYGYW5edtczNOv/hxCRDQulDY4lSzp3U3yKl2UW0u5MktajnrsAg=="/>
         </item>
     </channel>
 </rss>
