@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Mon, 07 Dec 2026 09:41:30 +0700</pubDate>
-            <sparkle:version>79</sparkle:version>
+            <pubDate>Mon, 07 Dec 2026 10:46:45 +0700</pubDate>
+            <sparkle:version>80</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,15 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (79)</h2>
-<h3>Mới</h3>
-<ul><li>Mac điều khiển Mac: hình truyền bằng HEVC 4:4:4 ở đúng độ phân giải của màn hình (màn 5K truyền 5120×2880), màu giữ đủ chi tiết nên chữ nét như nhìn trên máy, không còn chớp giữa mờ và nét. Cần cả hai Mac cùng chạy bản này; Windows, Android và Mac bản cũ vẫn chạy như trước.</li><li>Điều khiển từ iPhone qua 4G (cùng bản Beam mới trên iPhone): kết nối khoảng 1 giây, hình nét như khi dùng Wi-Fi.</li></ul>
-<h3>Đã cải thiện</h3>
-<ul><li>Ảnh nét không còn chớp mờ khi di hoặc rê chuột.</li><li>Bỏ được file đang giữ khỏi cửa sổ File bằng nút ✕.</li><li>Khi không có ai kết nối, Beam chạy nhẹ hơn và giải phóng bộ nhớ.</li></ul>
+<h2>Có gì mới ở 0.1.0 (80)</h2>
 <h3>Đã sửa</h3>
-<ul><li>Nút chuột đang giữ được nhả ra khi phiên điều khiển đóng hoặc bị ngắt giữa chừng.</li><li>Không còn khựng sau khi bấm vào ô nhập chữ.</li><li>Mac không còn bị treo khi nhận một thao tác cuộn bất thường.</li><li>Màn hình ảo và cửa sổ nhận file tắt theo khi máy điều khiển ngắt kết nối.</li><li>Số lần nhập sai PIN được tính theo ngày; xoá một máy khỏi danh sách thì PIN riêng của máy đó hết hiệu lực.</li></ul>
+<ul><li>Cuộn chuột không còn bị ngược khi cả hai Mac cùng dùng app chỉnh cuộn như Mos. Hướng cuộn giờ theo cài đặt của máy đang điều khiển, app chỉnh cuộn trên máy được điều khiển không đảo thêm lần nữa.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-79/Beam-0.1.0-79.zip" length="15805424" type="application/octet-stream" sparkle:edSignature="w5qP9XsYld2JxtGMcZhB0ZTxyM4fk4/j67ccc2twZ5WkNBQiOhFSc/LpAFNg0VkvxkZhHoQCOMjEroNdbtncCQ=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-80/Beam-0.1.0-80.zip" length="15805404" type="application/octet-stream" sparkle:edSignature="EhSO+X8E+ggaVxzrKBq6IyxdFZ1i/sC+T1N3r8oSJawU+1XGxm8HeBEN3xVQMGTTfmzaBxuQIjQYsdRcAU+mCQ=="/>
         </item>
     </channel>
 </rss>
