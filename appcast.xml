@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Tue, 15 Dec 2026 10:14:47 +0700</pubDate>
-            <sparkle:version>82</sparkle:version>
+            <pubDate>Tue, 15 Dec 2026 13:46:36 +0700</pubDate>
+            <sparkle:version>83</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,11 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (82)</h2>
-<h3>Đã cải thiện</h3>
-<ul><li>Khi máy kia đang khóa, cửa sổ điều khiển không còn hiện thông báo che lên hình. Dòng nhỏ dưới tên máy vẫn ghi "Đang khóa".</li></ul>
+<h2>Có gì mới ở 0.1.0 (83)</h2>
+<h3>Mới</h3>
+<ul><li>Cửa sổ Beam trên Mac dùng chung danh sách máy với app Beam trên iPhone qua iCloud Keychain. Máy đã ghép trên iPhone hiện luôn trên Mac, không phải nhập lại ID.</li><li>Máy nào chưa ghép với Mac thì Mac tự ghép bằng PIN riêng đặt trên iPhone. Khi thêm máy mới, ô PIN cũng được điền sẵn PIN riêng.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-82/Beam-0.1.0-82.zip" length="15805323" type="application/octet-stream" sparkle:edSignature="n7IYvbeaXDKMlrXbtAC8aFZr/OIUn/all0cDqiN9S8dK1vYj9FSCgKiXLroniNzAvQf7fEp1tA+NuEoOJh0bBA=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-83/Beam-0.1.0-83.zip" length="15826216" type="application/octet-stream" sparkle:edSignature="g7Favtj/rhuYHAuQCEw4LkWSeCgF7qqqTyacumKhCayVUctPsHdRe8cbaQmE0CNHV9zJVmzyjS9fm0yOSLJTBQ=="/>
         </item>
     </channel>
 </rss>
