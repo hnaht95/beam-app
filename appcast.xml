@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Thu, 17 Dec 2026 17:17:24 +0700</pubDate>
-            <sparkle:version>86</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 17:33:45 +0700</pubDate>
+            <sparkle:version>87</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,11 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (86)</h2>
+<h2>Có gì mới ở 0.1.0 (87)</h2>
 <h3>Đã cải thiện</h3>
-<ul><li>Thanh trên cùng của cửa sổ điều khiển cùng màu với cửa sổ <strong>File</strong>, không còn ngả xanh theo hình nền.</li><li>Nút <strong>Chỉ xem</strong> và nút khay khi bật thì sáng nền trắng, biểu tượng đen, dễ thấy hơn.</li><li>Mở cửa sổ <strong>File</strong> thì thanh tiến trình nổi trên màn hình tạm ẩn, vì danh sách đã hiện file đang chuyển.</li></ul>
+<ul><li>Cửa sổ <strong>File</strong> trên máy đang được điều khiển có giao diện mới, giống cửa sổ File bên máy điều khiển: ô thả file, hai tab <strong>Đã nhận</strong> và <strong>Đã gửi</strong>, thấy trọn tối đa bốn file.</li><li>Cửa sổ điều khiển và các cửa sổ <strong>File</strong> luôn dùng nền tối, kể cả khi Mac để giao diện sáng.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-86/Beam-0.1.0-86.zip" length="15999889" type="application/octet-stream" sparkle:edSignature="KTxjD7w1Jj3rVrQAOKSXuFvGTlTli4IoqtLxPoeDinxYIBi5e8MxO+bIZkXrcYDaweeawu5RWE1u8HO1dHOOCg=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-87/Beam-0.1.0-87.zip" length="16000390" type="application/octet-stream" sparkle:edSignature="Blznsbl34uQcPQi5h2mOZnwCHfuXbAfP/RqrG/d2VOEmI+mu7VGqCOORfurkbMS/Bqm8RfDr4PiBI/Ghpm4IBw=="/>
         </item>
     </channel>
 </rss>
