@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Wed, 16 Dec 2026 11:43:43 +0700</pubDate>
-            <sparkle:version>84</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 16:06:32 +0700</pubDate>
+            <sparkle:version>85</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,13 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (84)</h2>
-<h3>Mới</h3>
-<ul><li>Nút <strong>Chỉ xem</strong> (hình con mắt) đầu thanh công cụ khi điều khiển máy khác. Bật lên thì chỉ xem, không gửi chuột hay bàn phím sang máy kia, các phím tắt như ⌘Tab vẫn dùng trên Mac này. Nút chuyển màu cam khi đang bật, và được nhớ riêng cho từng máy.</li><li>Một cửa sổ <strong>Cài đặt</strong> (⌘,) gom hết: ID và PIN cố định của máy này, thiết bị đã ghép, Tràn viền, máy đã lưu, máy chủ. Menu trên thanh menu vì thế gọn hơn.</li></ul>
+<h2>Có gì mới ở 0.1.0 (85)</h2>
 <h3>Đã cải thiện</h3>
-<ul><li>Thanh công cụ khi điều khiển: các nút phẳng, gom thành từng cụm, sáng nền khi rê chuột, biểu tượng cùng kiểu và cùng cỡ.</li><li>Cửa sổ Beam theo kiểu Follo: nền mới, giữ tỉ lệ 3:2 khi kéo đổi cỡ, nhỏ nhất 960×640. Các máy khác nằm trong một khung riêng, cuộn bên trong với thanh cuộn mảnh ngay bên phải khung, không còn đường kẻ giữa các dòng.</li></ul>
+<ul><li>Cửa sổ <strong>File</strong> gắn sát mép phải cửa sổ điều khiển và đi theo nó. Màn hình hết chỗ thì nó nằm gọn bên trong. Bấm nút khay trên thanh công cụ để mở hoặc đóng, nút sáng lên khi đang mở.</li><li>Hai tab <strong>Đã nhận</strong> và <strong>Đã gửi</strong>. File đang chuyển nằm đầu tab của nó, chỉ còn tên và một thanh tiến trình mảnh.</li><li>Thấy trọn tối đa bốn file, nhiều hơn thì cuộn. Tab chưa có gì thì ghi <strong>Trống</strong>.</li><li>Các nút là nút tròn có biểu tượng, rê chuột lên để xem chú thích. Thả file vào chỗ nào trong cửa sổ cũng gửi được.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-84/Beam-0.1.0-84.zip" length="15916207" type="application/octet-stream" sparkle:edSignature="6Edpz4eSWvFMDBpVZaVYbl26SpVL3V7d9GIHY0PTDBEKkWPGPyN2R9n/3Gwb3QeHTkTFByEt6rBt+d41Xi2jBg=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-85/Beam-0.1.0-85.zip" length="15995563" type="application/octet-stream" sparkle:edSignature="ni8DIfc7ABRHgoKoqb+fMRFw4GZg4E82c0KcCdi4Pqc+b5km3xfks0xZjt0HTNctYdiMJMNpDrHqoQHXxR6mCw=="/>
         </item>
     </channel>
 </rss>
