@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Thu, 17 Dec 2026 16:06:32 +0700</pubDate>
-            <sparkle:version>85</sparkle:version>
+            <pubDate>Thu, 17 Dec 2026 17:17:24 +0700</pubDate>
+            <sparkle:version>86</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,11 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (85)</h2>
+<h2>Có gì mới ở 0.1.0 (86)</h2>
 <h3>Đã cải thiện</h3>
-<ul><li>Cửa sổ <strong>File</strong> gắn sát mép phải cửa sổ điều khiển và đi theo nó. Màn hình hết chỗ thì nó nằm gọn bên trong. Bấm nút khay trên thanh công cụ để mở hoặc đóng, nút sáng lên khi đang mở.</li><li>Hai tab <strong>Đã nhận</strong> và <strong>Đã gửi</strong>. File đang chuyển nằm đầu tab của nó, chỉ còn tên và một thanh tiến trình mảnh.</li><li>Thấy trọn tối đa bốn file, nhiều hơn thì cuộn. Tab chưa có gì thì ghi <strong>Trống</strong>.</li><li>Các nút là nút tròn có biểu tượng, rê chuột lên để xem chú thích. Thả file vào chỗ nào trong cửa sổ cũng gửi được.</li></ul>
+<ul><li>Thanh trên cùng của cửa sổ điều khiển cùng màu với cửa sổ <strong>File</strong>, không còn ngả xanh theo hình nền.</li><li>Nút <strong>Chỉ xem</strong> và nút khay khi bật thì sáng nền trắng, biểu tượng đen, dễ thấy hơn.</li><li>Mở cửa sổ <strong>File</strong> thì thanh tiến trình nổi trên màn hình tạm ẩn, vì danh sách đã hiện file đang chuyển.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-85/Beam-0.1.0-85.zip" length="15995563" type="application/octet-stream" sparkle:edSignature="ni8DIfc7ABRHgoKoqb+fMRFw4GZg4E82c0KcCdi4Pqc+b5km3xfks0xZjt0HTNctYdiMJMNpDrHqoQHXxR6mCw=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-86/Beam-0.1.0-86.zip" length="15999889" type="application/octet-stream" sparkle:edSignature="KTxjD7w1Jj3rVrQAOKSXuFvGTlTli4IoqtLxPoeDinxYIBi5e8MxO+bIZkXrcYDaweeawu5RWE1u8HO1dHOOCg=="/>
         </item>
     </channel>
 </rss>
