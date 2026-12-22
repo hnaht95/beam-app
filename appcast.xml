@@ -4,8 +4,8 @@
         <title>Beam Host</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Sun, 20 Dec 2026 23:43:06 +0700</pubDate>
-            <sparkle:version>88</sparkle:version>
+            <pubDate>Tue, 22 Dec 2026 10:25:21 +0700</pubDate>
+            <sparkle:version>90</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
@@ -34,11 +34,11 @@ code {
   background: rgba(128, 128, 128, 0.18);
 }
 </style>
-<h2>Có gì mới ở 0.1.0 (88)</h2>
+<h2>Có gì mới ở 0.1.0 (90)</h2>
 <h3>Đã sửa</h3>
-<ul><li>Các nhóm nút trên thanh công cụ của cửa sổ điều khiển lại cách nhau, không còn dính liền.</li><li>Cửa sổ <strong>File</strong> gắn cạnh cửa sổ điều khiển: thả file vào ô phía trên giờ gửi được, trước đây ô này không nhận.</li></ul>
+<ul><li>Khoảng cách giữa các nhóm nút trên thanh công cụ của cửa sổ điều khiển giờ giống nhau trên mọi máy Mac. Trước đây có máy bị dính sát, có máy lại cách quá xa.</li></ul>
 ]]></description>
-            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-88/Beam-0.1.0-88.zip" length="16001498" type="application/octet-stream" sparkle:edSignature="sCofHVKJGtu9WND0rIBDghtaMZX6pJn8IuBDOXB7Eja93LysgCGj99YwwBs/JRm4QaxKwQBkN+3HRBdQ5W78Dg=="/>
+            <enclosure url="https://github.com/hnaht95/beam-app/releases/download/mac-90/Beam-0.1.0-90.zip" length="16001036" type="application/octet-stream" sparkle:edSignature="0zciJfQJDRLkckAGkPq68K6YHsX9AQDCMffoUz9iC3nKK2nibReC2zzPKz+2SCuSYz86iUyo5WAdJjTh5WyZAQ=="/>
         </item>
     </channel>
 </rss>
